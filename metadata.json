@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Fast web proxy browser with safe script isolation, asset rewriting, and live HTTP header inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
